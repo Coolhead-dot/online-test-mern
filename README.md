@@ -4,8 +4,8 @@
 A full-stack online assessment platform built with **MongoDB, Express.js, React (Vite), and Node.js**. Features secure JWT authentication, a persistent server-validated 10-minute countdown timer, zero answer leakage before submission, single-submission enforcement, attempt history, and an admin question-management panel.
 
 ## Live Demo
-- **Frontend (Vercel):** https://your-app-name.vercel.app
-- **Backend API (Render):** https://your-backend-name.onrender.com
+- **Frontend (Vercel):** [https://online-test-mern.vercel.app](https://online-test-mern.vercel.app)
+- **Backend API (Render):** [https://online-test-mern.onrender.com](https://online-test-mern.onrender.com)
 
 ### Demo Credentials
 | Role | Email | Password |
@@ -27,5 +27,5 @@ A full-stack online assessment platform built with **MongoDB, Express.js, React 
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/YOUR_USERNAME/online-test-mern.git](https://github.com/YOUR_USERNAME/online-test-mern.git)
+git clone [https://github.com/Coolhead-dot/online-test-mern.git](https://github.com/Coolhead-dot/online-test-mern.git)
 cd online-test-mern
